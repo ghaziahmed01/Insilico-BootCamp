@@ -41,7 +41,7 @@ As a check I shuffled the labels at random and trained the same model again. It
 scored R2 = -0.203, which is what should happen when there is no real pattern left to
 find. If that run had scored well it would have meant something was wrong with the split.
 
-![model performance](figures/figure_2_model_performance.png)
+![Chemical Space](figure_1_chemical_space.png)
 
 ## Where the model can be trusted
 
@@ -55,7 +55,7 @@ A prediction for a molecule that sits far from everything in the training set is
 not worth much, however confident the number looks. Anyone using this model should
 report that similarity alongside the prediction.
 
-![applicability domain](figures/figure_3_applicability_domain.png)
+![Applicability Domain](figure_3_applicability_domain.png)
 
 ## What I found
 
